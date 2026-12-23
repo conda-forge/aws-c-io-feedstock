@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "1.1.4"
+  version: "1.1.5"
 
 package:
   name: aws-c-io
@@ -9,10 +9,10 @@ package:
 
 source:
   url: https://github.com/awslabs/aws-c-io/archive/v${{ version }}.tar.gz
-  sha256: 61940296eab29fdfc2b3d8c8c53f78ae7fed238cc7182588964427b62adfe22f
+  sha256: 011fbb286f96a1fa937ca98173a7680b5156e87856c8a9dcbba5169f6f93757a
 
 build:
-  number: 3
+  number: 0
 
 requirements:
   build:
